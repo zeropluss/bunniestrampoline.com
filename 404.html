@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - 兔子跳走了 | Bunny Trampoline</title>
+    <meta name="description" content="页面未找到，但别担心，我们有更多精彩内容等着你。">
+    <meta name="robots" content="noindex, follow">
+    
+    <!-- 字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- 样式 -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <style>
+        .bunny-404 {
+            font-size: 8rem;
+            line-height: 1;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="/" class="nav-logo">
+                    <span style="font-family: var(--font-bebas); font-size: 1.5rem; color: var(--color-primary);">BUNNY TRAMPOLINE</span>
+                </a>
+                <ul class="nav-menu hide-mobile">
+                    <li><a href="/" class="nav-link">首页</a></li>
+                    <li><a href="/ai-vs-real.html" class="nav-link">真假鉴定</a></li>
+                    <li><a href="/how-to-create.html" class="nav-link">复刻教程</a></li>
+                    <li><a href="/templates.html" class="nav-link">素材库</a></li>
+                    <li><a href="/prompt-pack.html" class="nav-link text-accent">Prompt包</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 404内容 -->
+    <div class="hero">
+        <div class="container text-center">
+            <div class="bunny-404 text-primary mb-4">🐰</div>
+            <h1 class="mb-4">404 - 兔子跳走了！</h1>
+            <p class="text-gray mb-8" style="font-size: 1.25rem;">
+                这只兔子跳得太高，找不到回来的路了...<br>
+                不过别担心，我们还有很多兔子在等你
+            </p>
+            
+            <div class="space-y-4">
+                <a href="/" class="btn btn-primary">回到首页</a>
+                <a href="/how-to-create.html" class="btn btn-secondary ml-4">学习制作兔子视频</a>
+            </div>
+            
+            <div class="mt-8">
+                <p class="text-gray">或者看看这些热门页面：</p>
+                <div class="mt-4">
+                    <a href="/ai-vs-real.html" class="text-primary">真假鉴定</a>
+                    <span class="text-gray mx-2">·</span>
+                    <a href="/templates.html" class="text-primary">免费素材</a>
+                    <span class="text-gray mx-2">·</span>
+                    <a href="/prompt-pack.html" class="text-primary">Prompt包</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 5秒后自动建议跳转
+        setTimeout(() => {
+            const suggestion = document.createElement('div');
+            suggestion.className = 'text-center mt-8 fade-in';
+            suggestion.innerHTML = '<p class="text-accent">💡 提示：5秒后将自动跳转到首页...</p>';
+            document.querySelector('.hero .container').appendChild(suggestion);
+            
+            setTimeout(() => {
+                window.location.href = '/';
+            }, 5000);
+        }, 3000);
+    </script>
+</body>
+</html>

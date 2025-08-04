@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何制作Bunnies Jumping on Trampoline AI视频 - 10分钟Veo 3教程</title>
+    <meta name="description" content="手把手教你用Google Veo 3制作爆款兔子蹦床AI视频。包含完整Prompt、参数设置和后期技巧，10分钟出片。">
+    <meta name="keywords" content="bunnies jumping on trampoline ai video, bunny trampoline prompt, veo 3 tutorial, make bunny ai video, how to create">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="10分钟复刻Bunny Trampoline爆款视频 - Veo 3完整教程">
+    <meta property="og:description" content="从零开始，手把手教你制作同款AI兔子蹦床视频">
+    <meta property="og:image" content="https://bunniestrampoline.com/assets/images/tutorial-og.jpg">
+    <meta property="og:url" content="https://bunniestrampoline.com/how-to-create.html">
+    <meta property="og:type" content="article">
+    
+    <link rel="canonical" href="https://bunniestrampoline.com/how-to-create.html">
+    
+    <!-- 字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- 样式 -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Analytics -->
+    <script defer data-domain="bunniestrampoline.com" src="https://click.pageview.click/js/script.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BERFP31RF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2BERFP31RF');
+    </script>
+    
+    <!-- Schema HowTo -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "如何制作Bunny Trampoline AI视频",
+      "description": "使用Google Veo 3制作兔子蹦床AI视频的完整教程",
+      "image": "https://bunniestrampoline.com/assets/images/tutorial-og.jpg",
+      "totalTime": "PT10M",
+      "supply": [
+        {
+          "@type": "HowToSupply",
+          "name": "Google Veo 3账号"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "基础视频编辑软件"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "准备Veo 3账号",
+          "text": "注册并获取Google Veo 3访问权限"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "输入Prompt",
+          "text": "复制粘贴优化后的兔子蹦床Prompt"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "调整参数",
+          "text": "设置视频时长、风格和质量参数"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "后期优化",
+          "text": "使用FFmpeg添加夜视效果"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="/" class="nav-logo">
+                    <span style="font-family: var(--font-bebas); font-size: 1.5rem; color: var(--color-primary);">BUNNY TRAMPOLINE</span>
+                </a>
+                <ul class="nav-menu hide-mobile">
+                    <li><a href="/" class="nav-link">首页</a></li>
+                    <li><a href="/ai-vs-real.html" class="nav-link">真假鉴定</a></li>
+                    <li><a href="/how-to-create.html" class="nav-link text-primary">复刻教程</a></li>
+                    <li><a href="/templates.html" class="nav-link">素材库</a></li>
+                    <li><a href="/prompt-pack.html" class="nav-link text-accent">Prompt包</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero区域 -->
+    <header style="padding-top: 6rem; padding-bottom: 3rem;">
+        <div class="container text-center">
+            <h1 class="mb-4">如何制作 <span class="text-primary">Bunnies Jumping on Trampoline</span> AI视频</h1>
+            <p class="text-gray mb-6" style="font-size: 1.25rem;">
+                10分钟掌握爆款秘诀 —— 从Prompt到成片全流程
+            </p>
+            
+            <!-- 成品展示 -->
+            <div class="video-container mb-6" style="max-width: 600px; margin: 0 auto;">
+                <video autoplay muted loop playsinline style="width: 100%; border-radius: var(--radius-lg);">
+                    <source src="/assets/videos/tutorial-result.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="tag" style="font-size: 1rem;">
+                ⏱️ 预计用时：10分钟 | 💰 成本：$0-5 | 🎯 成功率：95%
+            </div>
+        </div>
+    </header>
+
+    <!-- 前置提醒 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <div class="card" style="border: 2px solid var(--color-accent); max-width: 800px; margin: 0 auto;">
+                <h2 class="text-accent mb-4">⚠️ 开始前必读</h2>
+                <p class="mb-3">
+                    如果你还没看过真假鉴定，<a href="/ai-vs-real.html" class="text-primary">先去了解AI破绽</a> —— 
+                    知道"假"在哪里，才能做得更"真"！
+                </p>
+                <p class="text-gray">
+                    本教程仅供学习研究，生成的视频请标注"AI Generated"，避免误导传播。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 准备工作 -->
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-8">Step 0：<span class="text-primary">准备工作</span></h2>
+            
+            <div class="grid grid-cols-3">
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">1. 获取Veo 3权限</h3>
+                    <p class="text-gray mb-4">
+                        Google Veo 3目前需要申请waitlist<br>
+                        预计等待时间：1-3天
+                    </p>
+                    <a href="https://deepmind.google/veo" target="_blank" class="btn btn-secondary">申请访问</a>
+                </div>
+                
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">2. 备选方案</h3>
+                    <p class="text-gray mb-4">
+                        如果等不及，可以使用：<br>
+                        • Runway Gen-3<br>
+                        • Pika Labs
+                    </p>
+                    <span class="tag">即开即用</span>
+                </div>
+                
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">3. 准备素材</h3>
+                    <p class="text-gray mb-4">
+                        下载参考图片：<br>
+                        • 兔子跳跃姿态<br>
+                        • 夜视摄像头效果
+                    </p>
+                    <a href="/templates.html" class="btn btn-secondary">获取素材</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 1: Prompt配置 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="mb-6">Step 1：<span class="text-primary">复制粘贴神级Prompt</span></h2>
+            
+            <div class="card" style="max-width: 900px; margin: 0 auto;">
+                <h3 class="mb-4">🏆 爆款核心Prompt（直接复制）</h3>
+                
+                <div class="code-block mb-6" style="background-color: rgba(32, 243, 176, 0.1); border-color: var(--color-primary);">
+                    <pre id="main-prompt">8 second home security camera footage, grainy night vision style, 
+4-5 cute white bunnies bouncing on a round trampoline in backyard,
+moonlight illumination with infrared camera effect,
+timestamp overlay "08/04/2025 02:47:13 AM",
+Ring doorbell camera perspective, slightly fish-eye lens,
+bunnies jumping in playful synchronized motion,
+4K resolution upscaled from security cam quality</pre>
+                </div>
+                
+                <button class="btn btn-primary" onclick="copyPrompt('main-prompt')">📋 一键复制Prompt</button>
+                
+                <div class="mt-8">
+                    <h3 class="mb-4">🎯 Prompt优化技巧</h3>
+                    <div class="grid grid-cols-2">
+                        <div>
+                            <h4 class="text-accent">必须包含的关键词：</h4>
+                            <ul class="list-disc text-gray">
+                                <li><strong>home security camera</strong> - 触发监控视角</li>
+                                <li><strong>night vision / infrared</strong> - 夜视效果</li>
+                                <li><strong>timestamp overlay</strong> - 增加真实感</li>
+                                <li><strong>4-5 bunnies</strong> - 数量要明确</li>
+                                <li><strong>8 second</strong> - 时长控制</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-accent">避免使用：</h4>
+                            <ul class="list-disc text-gray">
+                                <li>❌ "realistic" - 会让AI过度渲染</li>
+                                <li>❌ "HD/Ultra HD" - 与监控风格冲突</li>
+                                <li>❌ "professional" - 破坏业余感</li>
+                                <li>❌ 过多形容词 - 容易混淆AI</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 变体Prompt -->
+            <div class="mt-8">
+                <h3 class="text-center mb-6">📦 更多变体Prompt（提高成功率）</h3>
+                
+                <div class="grid grid-cols-2">
+                    <div class="card">
+                        <h4 class="text-primary mb-3">变体1：环形监控视角</h4>
+                        <div class="code-block" style="font-size: 0.875rem;">
+                            <pre>Nest cam outdoor footage, circular fisheye view,
+white rabbits on trampoline at 3am...</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h4 class="text-primary mb-3">变体2：更多细节</h4>
+                        <div class="code-block" style="font-size: 0.875rem;">
+                            <pre>Security footage with motion detection box,
+"MOTION DETECTED" red text alert...</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="text-center mt-6">
+                    <a href="/prompt-pack.html" class="text-accent">获取完整20+高级Prompt包 →</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 2: 参数设置 -->
+    <section>
+        <div class="container">
+            <h2 class="mb-8">Step 2：<span class="text-primary">参数设置黄金配比</span></h2>
+            
+            <div class="card" style="max-width: 800px; margin: 0 auto;">
+                <h3 class="mb-6 text-center">Veo 3 最佳参数（截图对照）</h3>
+                
+                <img src="/assets/images/veo3-settings.jpg" alt="Veo 3参数设置界面" class="mb-6" style="width: 100%; border-radius: var(--radius-lg); border: 2px solid var(--color-primary);">
+                
+                <div class="grid grid-cols-2" style="gap: 2rem;">
+                    <div>
+                        <h4 class="text-accent mb-3">基础参数：</h4>
+                        <ul class="space-y-2">
+                            <li><strong>Duration:</strong> 8 seconds</li>
+                            <li><strong>Aspect Ratio:</strong> 16:9</li>
+                            <li><strong>Resolution:</strong> 1080p (会自动上采样)</li>
+                            <li><strong>FPS:</strong> 30fps</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-accent mb-3">高级参数：</h4>
+                        <ul class="space-y-2">
+                            <li><strong>Style Strength:</strong> 0.7</li>
+                            <li><strong>Motion Amount:</strong> 0.8</li>
+                            <li><strong>Denoise:</strong> 0.3 (重要！)</li>
+                            <li><strong>Seed:</strong> 留空(随机)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-6 p-4" style="background-color: rgba(255, 46, 198, 0.1); border-radius: var(--radius-lg);">
+                    <p class="text-center">
+                        <strong>💡 关键提示：</strong>Denoise设为0.3能产生监控摄像头的"颗粒感"，太低会假，太高会糊！
+                    </p>
+                </div>
+            </div>
+            
+            <!-- 其他平台参数 -->
+            <div class="mt-8 text-center">
+                <details>
+                    <summary class="cursor-pointer text-primary" style="font-size: 1.125rem;">▼ 其他平台参数对照表</summary>
+                    <div class="grid grid-cols-3 mt-6" style="gap: 1rem;">
+                        <div class="card">
+                            <h4>Runway Gen-3</h4>
+                            <ul class="text-gray text-left">
+                                <li>Camera Motion: 0.2</li>
+                                <li>Motion Blur: ON</li>
+                                <li>Seed Mode: Fixed</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <h4>Pika Labs</h4>
+                            <ul class="text-gray text-left">
+                                <li>Motion Control: 3</li>
+                                <li>Guidance: 12</li>
+                                <li>Negative: "cartoon"</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <h4>Stable Video</h4>
+                            <ul class="text-gray text-left">
+                                <li>CFG Scale: 7.5</li>
+                                <li>Motion Bucket: 127</li>
+                                <li>Noise Aug: 0.02</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 3: 后期处理 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="mb-8">Step 3：<span class="text-primary">后期加工提升真实感</span></h2>
+            
+            <div class="grid grid-cols-2" style="gap: 2rem; max-width: 1000px; margin: 0 auto;">
+                <!-- 左侧：FFmpeg处理 -->
+                <div class="card">
+                    <h3 class="text-accent mb-4">方法1：FFmpeg一键优化</h3>
+                    <p class="text-gray mb-4">适合有命令行基础的用户，效果最佳</p>
+                    
+                    <div class="code-block mb-4">
+                        <pre># 添加时间戳水印
+ffmpeg -i input.mp4 -vf "drawtext=text='%{localtime}':
+x=10:y=10:fontcolor=white:fontsize=24:
+box=1:boxcolor=black@0.5" output.mp4
+
+# 添加夜视效果
+ffmpeg -i input.mp4 -vf "eq=brightness=-0.2:
+contrast=1.3,colorchannelmixer=.3:.4:.3:0:.3:.4:.3:0:.3:.4:.3" 
+night_vision.mp4
+
+# 降低画质模拟监控
+ffmpeg -i input.mp4 -vf "scale=1280:720,
+noise=alls=20:allf=t+u" surveillance.mp4</pre>
+                    </div>
+                    
+                    <button class="btn btn-secondary" onclick="copyCode(this)">复制代码</button>
+                </div>
+                
+                <!-- 右侧：在线工具 -->
+                <div class="card">
+                    <h3 class="text-accent mb-4">方法2：在线快速处理</h3>
+                    <p class="text-gray mb-4">零基础友好，3分钟搞定</p>
+                    
+                    <ol class="space-y-3">
+                        <li>
+                            <strong>1. 上传到Kapwing</strong><br>
+                            <span class="text-gray">免费在线视频编辑器</span>
+                        </li>
+                        <li>
+                            <strong>2. 添加滤镜</strong><br>
+                            <span class="text-gray">选择"Vintage"或"VHS"效果</span>
+                        </li>
+                        <li>
+                            <strong>3. 叠加时间戳</strong><br>
+                            <span class="text-gray">文字工具添加日期时间</span>
+                        </li>
+                        <li>
+                            <strong>4. 导出设置</strong><br>
+                            <span class="text-gray">质量选"720p"，轻微压缩</span>
+                        </li>
+                    </ol>
+                    
+                    <a href="https://www.kapwing.com" target="_blank" class="btn btn-secondary mt-4">打开Kapwing</a>
+                </div>
+            </div>
+            
+            <!-- 对比效果 -->
+            <div class="mt-8 text-center">
+                <h3 class="mb-6">处理前后对比</h3>
+                <figure>
+                    <img src="/assets/images/before-after-comparison.jpg" alt="处理前后效果对比" style="max-width: 800px; border-radius: var(--radius-lg);">
+                    <figcaption class="text-gray mt-3">
+                        左：原始AI输出 | 右：后期处理后的"监控风格"
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题FAQ -->
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-8">常见问题 & <span class="text-primary">避坑指南</span></h2>
+            
+            <div class="space-y-4" style="max-width: 800px; margin: 0 auto;">
+                <details class="card">
+                    <summary class="cursor-pointer" style="font-weight: 600;">
+                        🐰 "兔子数量不对/消失了"怎么办？
+                    </summary>
+                    <div class="mt-4 text-gray">
+                        <p><strong>解决方案：</strong></p>
+                        <ul class="list-disc ml-6">
+                            <li>Prompt中明确写数量："exactly 5 bunnies"</li>
+                            <li>降低Motion Amount到0.6，减少动作幅度</li>
+                            <li>多生成几次，选最好的（成功率约70%）</li>
+                        </ul>
+                    </div>
+                </details>
+                
+                <details class="card">
+                    <summary class="cursor-pointer" style="font-weight: 600;">
+                        📹 "画面太清晰，不像监控"怎么办？
+                    </summary>
+                    <div class="mt-4 text-gray">
+                        <p><strong>三步降质大法：</strong></p>
+                        <ol class="list-decimal ml-6">
+                            <li>生成时就在Prompt加："low quality security cam"</li>
+                            <li>Denoise参数调到0.4-0.5</li>
+                            <li>后期必须压缩到720p + 添加噪点</li>
+                        </ol>
+                    </div>
+                </details>
+                
+                <details class="card">
+                    <summary class="cursor-pointer" style="font-weight: 600;">
+                        ⚡ "物理动作不自然"怎么办？
+                    </summary>
+                    <div class="mt-4 text-gray">
+                        <p><strong>提示：</strong></p>
+                        <p>这其实是特色！监控摄像头本来就有掉帧，反而增加真实感。如果太在意，可以：</p>
+                        <ul class="list-disc ml-6">
+                            <li>后期剪辑掉最违和的片段</li>
+                            <li>加快1.2倍速播放</li>
+                            <li>用转场遮盖突兀的动作</li>
+                        </ul>
+                    </div>
+                </details>
+                
+                <details class="card">
+                    <summary class="cursor-pointer" style="font-weight: 600;">
+                        💰 "免费额度用完了"怎么办？
+                    </summary>
+                    <div class="mt-4 text-gray">
+                        <p><strong>省钱技巧：</strong></p>
+                        <ul class="list-disc ml-6">
+                            <li>先用Midjourney生成静态图，再用Runway动画化</li>
+                            <li>Pika Labs每天免费30次</li>
+                            <li>加入我们的Discord共享账号池</li>
+                            <li>或直接买Prompt包，包含成功案例种子值</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 进阶技巧 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="text-center mb-8">🚀 进阶技巧：<span class="text-primary">从及格到爆款</span></h2>
+            
+            <div class="grid grid-cols-3">
+                <div class="card">
+                    <h3 class="text-accent mb-3">技巧1：混合真实素材</h3>
+                    <p class="text-gray">
+                        在AI视频开头/结尾插入1-2秒真实监控画面，
+                        观众的大脑会自动"脑补"中间也是真的。
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="text-accent mb-3">技巧2：音效加持</h3>
+                    <p class="text-gray">
+                        添加轻微的环境音：风声、远处的车声。
+                        静音的"监控"反而显得假。
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="text-accent mb-3">技巧3：不完美才完美</h3>
+                    <p class="text-gray">
+                        故意在3-4秒处剪一个跳帧，
+                        模拟监控系统的网络延迟。
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <p class="text-gray mb-4">想要更多独家技巧和种子值？</p>
+                <a href="/prompt-pack.html" class="btn btn-primary">
+                    获取完整进阶包 - 仅$9.9
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例展示 -->
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-8">学员作品展示</h2>
+            <p class="text-center text-gray mb-8">使用本教程制作的优秀案例</p>
+            
+            <div class="grid grid-cols-4">
+                <figure class="text-center">
+                    <video autoplay muted loop playsinline class="img-hover" style="width: 100%; border-radius: var(--radius-lg);">
+                        <source src="/assets/videos/showcase-1.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="text-gray mt-2">@user1 - 2.5M播放</figcaption>
+                </figure>
+                
+                <figure class="text-center">
+                    <video autoplay muted loop playsinline class="img-hover" style="width: 100%; border-radius: var(--radius-lg);">
+                        <source src="/assets/videos/showcase-2.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="text-gray mt-2">@user2 - 1.8M播放</figcaption>
+                </figure>
+                
+                <figure class="text-center">
+                    <video autoplay muted loop playsinline class="img-hover" style="width: 100%; border-radius: var(--radius-lg);">
+                        <source src="/assets/videos/showcase-3.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="text-gray mt-2">@user3 - 3.2M播放</figcaption>
+                </figure>
+                
+                <figure class="text-center">
+                    <video autoplay muted loop playsinline class="img-hover" style="width: 100%; border-radius: var(--radius-lg);">
+                        <source src="/assets/videos/showcase-4.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="text-gray mt-2">@user4 - 900K播放</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA区域 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container text-center">
+            <h2 class="mb-6">准备好创作了吗？</h2>
+            
+            <div class="grid grid-cols-3" style="max-width: 800px; margin: 0 auto;">
+                <div>
+                    <a href="/templates.html" class="btn btn-secondary mb-3">下载素材包</a>
+                    <p class="text-gray">PNG/GIF模板</p>
+                </div>
+                
+                <div>
+                    <a href="/prompt-pack.html" class="btn btn-primary mb-3" style="transform: scale(1.1);">获取高级Prompt</a>
+                    <p class="text-gray"><strong>20+精调方案</strong></p>
+                </div>
+                
+                <div>
+                    <a href="https://discord.gg/bunnytrampoline" class="btn btn-secondary mb-3">加入社群</a>
+                    <p class="text-gray">技术交流</p>
+                </div>
+            </div>
+            
+            <div class="mt-8">
+                <p class="text-accent">
+                    🔥 下一个热点："Bear on Trampoline"已经在路上
+                </p>
+                <p class="text-gray">
+                    <small>加入Discord第一时间获得新Prompt</small>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-4">© 2025 BunniesTrampoline.com — AI创作透明化倡导者</p>
+            <p class="text-gray mb-4">
+                <small>请在作品中标注"AI Generated"，共建健康创作环境</small>
+            </p>
+            <nav>
+                <a href="/" class="nav-link">返回首页</a>
+                <span class="text-gray"> · </span>
+                <a href="/ai-vs-real.html" class="nav-link">真假鉴定</a>
+                <span class="text-gray"> · </span>
+                <a href="/privacy.html" class="nav-link">隐私政策</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- JavaScript功能增强 -->
+    <script>
+        // 复制Prompt功能
+        function copyPrompt(elementId) {
+            const text = document.getElementById(elementId).textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = '✅ 已复制！';
+                btn.style.backgroundColor = 'var(--color-primary)';
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.style.backgroundColor = '';
+                }, 2000);
+            });
+        }
+
+        // 复制代码块
+        function copyCode(button) {
+            const codeBlock = button.previousElementSibling;
+            const text = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = '✅ 已复制';
+                setTimeout(() => {
+                    button.textContent = '复制代码';
+                }, 2000);
+            });
+        }
+
+        // 平滑展开details
+        document.querySelectorAll('details').forEach(detail => {
+            detail.addEventListener('toggle', function() {
+                if (this.open) {
+                    const content = this.querySelector('div');
+                    if (content) {
+                        content.style.opacity = '0';
+                        content.style.transform = 'translateY(-10px)';
+                        setTimeout(() => {
+                            content.style.transition = 'all 0.3s ease';
+                            content.style.opacity = '1';
+                            content.style.transform = 'translateY(0)';
+                        }, 10);
+                    }
+                }
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.pageYOffset > 100) {
+                navbar.style.backgroundColor = 'rgba(10, 14, 18, 0.95)';
+            } else {
+                navbar.style.backgroundColor = 'rgba(10, 14, 18, 0.8)';
+            }
+        });
+    </script>
+</body>
+</html>

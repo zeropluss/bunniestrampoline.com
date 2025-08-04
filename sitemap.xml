@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- 首页 - 最高优先级 -->
+  <url>
+    <loc>https://bunniestrampoline.com/</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bunniestrampoline.com/assets/images/og-cover.jpg</image:loc>
+      <image:title>Bunnies on Trampoline - AI视频真假鉴定</image:title>
+      <image:caption>全网最权威的兔子蹦床视频解析站</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- 核心内容页面 - 高优先级 -->
+  <url>
+    <loc>https://bunniestrampoline.com/ai-vs-real.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://bunniestrampoline.com/assets/images/ai-analysis-og.jpg</image:loc>
+      <image:title>Bunny Trampoline真假鉴定</image:title>
+      <image:caption>3大破绽证明这是AI生成视频</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://bunniestrampoline.com/assets/images/ai-thumb.jpg</video:thumbnail_loc>
+      <video:title>原始Bunny Trampoline病毒视频</video:title>
+      <video:description>8秒爆火的兔子蹦床视频完整版</video:description>
+      <video:content_loc>https://bunniestrampoline.com/assets/videos/bunny-trampoline-viral.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2025-07-27T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/how-to-create.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://bunniestrampoline.com/assets/images/tutorial-og.jpg</image:loc>
+      <image:title>如何制作Bunny Trampoline AI视频</image:title>
+      <image:caption>10分钟Veo 3完整教程</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://bunniestrampoline.com/assets/images/tutorial-thumb.jpg</video:thumbnail_loc>
+      <video:title>Bunny Trampoline制作教程</video:title>
+      <video:description>手把手教你用Veo 3制作同款AI视频</video:description>
+      <video:content_loc>https://bunniestrampoline.com/assets/videos/tutorial-demo.mp4</video:content_loc>
+      <video:duration>120</video:duration>
+    </video:video>
+  </url>
+  
+  <!-- 产品/服务页面 - 中高优先级 -->
+  <url>
+    <loc>https://bunniestrampoline.com/prompt-pack.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://bunniestrampoline.com/assets/images/prompt-pack-og.jpg</image:loc>
+      <image:title>Bunny Trampoline高级Prompt包</image:title>
+      <image:caption>20+精调Prompt方案，限时$9.9</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/templates.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://bunniestrampoline.com/assets/images/templates-og.jpg</image:loc>
+      <image:title>免费Bunny Trampoline素材库</image:title>
+      <image:caption>2000+高清PNG/GIF素材免费下载</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- 即将发布的博客文章 -->
+  <url>
+    <loc>https://bunniestrampoline.com/blog/bunny-trampoline-fact-check.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/5-signs-ai-animal-videos.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/bear-trampoline-next.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- 其他页面 -->
+  <url>
+    <loc>https://bunniestrampoline.com/newsletter.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/shop.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/about.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/privacy.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/terms.html</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <!-- 404页面通常不包含在sitemap中 -->
+</urlset>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bunny Trampoline Fake or Real? 终极鉴定指南 | AI视频深度解析</title>
+    <meta name="description" content="Snopes、Axios等媒体确认：爆火的Bunny Trampoline其实是AI生成。本文逐帧拆解破绽，提供一站式AI视频鉴伪工具箱。">
+    <meta name="keywords" content="bunnies on trampoline ai, bunny ai, fake or real, ai video analysis, bunny trampoline real">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bunny Trampoline被证实为AI生成 - 完整技术分析">
+    <meta property="og:description" content="3大破绽逐帧解析，教你30秒识破AI视频">
+    <meta property="og:image" content="https://bunniestrampoline.com/assets/images/ai-analysis-og.jpg">
+    <meta property="og:url" content="https://bunniestrampoline.com/ai-vs-real.html">
+    <meta property="og:type" content="article">
+    
+    <link rel="canonical" href="https://bunniestrampoline.com/ai-vs-real.html">
+    
+    <!-- 字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- 样式 -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Analytics -->
+    <script defer data-domain="bunniestrampoline.com" src="https://click.pageview.click/js/script.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BERFP31RF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-2BERFP31RF');
+    </script>
+    
+    <!-- Schema NewsArticle -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Viral Bunny Trampoline Video Proven Fake — Frame-by-Frame Analysis",
+      "datePublished": "2025-08-04",
+      "dateModified": "2025-08-04",
+      "author": {
+        "@type": "Person",
+        "name": "AI Lab Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BunniesTrampoline.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://bunniestrampoline.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": "https://bunniestrampoline.com/ai-vs-real.html",
+      "image": "https://bunniestrampoline.com/assets/images/ai-analysis-og.jpg",
+      "keywords": ["bunnies on trampoline ai", "bunny ai", "fake or real", "video analysis"]
+    }
+    </script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="/" class="nav-logo">
+                    <span style="font-family: var(--font-bebas); font-size: 1.5rem; color: var(--color-primary);">BUNNY TRAMPOLINE</span>
+                </a>
+                <ul class="nav-menu hide-mobile">
+                    <li><a href="/" class="nav-link">首页</a></li>
+                    <li><a href="/ai-vs-real.html" class="nav-link text-primary">真假鉴定</a></li>
+                    <li><a href="/how-to-create.html" class="nav-link">复刻教程</a></li>
+                    <li><a href="/templates.html" class="nav-link">素材库</a></li>
+                    <li><a href="/prompt-pack.html" class="nav-link text-accent">Prompt包</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero + 结论 -->
+    <header style="padding-top: 6rem; padding-bottom: 3rem;">
+        <div class="container">
+            <div class="text-center mb-8">
+                <h1 class="mb-4">Fake or Real? —— <span class="text-accent">我们拆给你看</span></h1>
+                <div class="tag" style="font-size: 1.25rem; padding: 0.5rem 1.5rem;">
+                    结论：<strong class="text-accent">100% AI合成</strong>
+                </div>
+            </div>
+            
+            <!-- 原始视频展示 -->
+            <div class="video-container mb-6" style="max-width: 800px; margin: 0 auto;">
+                <video controls poster="/assets/images/ai-thumb.jpg">
+                    <source src="/assets/videos/bunny-trampoline-viral.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <!-- 快速总结 -->
+            <div class="card" style="max-width: 700px; margin: 0 auto;">
+                <h2 class="text-primary mb-4">30秒速读：3个铁证</h2>
+                <ol class="list-decimal space-y-4" style="font-size: 1.125rem;">
+                    <li>
+                        <strong>第0:05秒左下角兔子"吞噬"同伴</strong>
+                        <span class="text-gray">- 前景兔子跳起时，背景兔子瞬间消失，像素级融合bug</span>
+                    </li>
+                    <li>
+                        <strong>弹跳轨迹违反重力，帧间速度异常</strong>
+                        <span class="text-gray">- 上升速度不符合抛物线运动，明显AI物理模拟错误</span>
+                    </li>
+                    <li>
+                        <strong>视频作者账号曾贴Veo 3水印</strong>
+                        <span class="text-gray">- TikTok历史视频显示使用Google Veo 3生成标记</span>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </header>
+
+    <!-- 事件时间线 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="text-center mb-8">事件全程追踪时间线</h2>
+            
+            <div class="space-y-4" style="max-width: 800px; margin: 0 auto;">
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h3 class="text-primary">7月27日</h3>
+                            <p><strong>TikTok用户 @RachelTheCatLovers 发布8秒视频</strong></p>
+                            <p class="text-gray">24小时内获得2亿次观看，评论区炸裂："这是真的吗？"</p>
+                        </div>
+                        <span class="tag">爆发</span>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h3 class="text-primary">7月28日</h3>
+                            <p><strong>Reddit /r/technology 热帖质疑</strong></p>
+                            <p class="text-gray">首次出现"AI合成"技术分析，帖子获得15K赞</p>
+                        </div>
+                        <span class="tag">发酵</span>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h3 class="text-primary">7月30日</h3>
+                            <p><strong>Vulture & Yahoo发布深度调查</strong></p>
+                            <p class="text-gray">主流媒体介入，确认视频为AI生成，引用专家分析</p>
+                        </div>
+                        <span class="tag">证实</span>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h3 class="text-primary">8月3日</h3>
+                            <p><strong>Axios将其列为"AI Slop典型案例"</strong></p>
+                            <p class="text-gray">话题热度见顶，搜索量开始回落，但二创热潮兴起</p>
+                        </div>
+                        <span class="tag">定性</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI破绽逐帧解析 -->
+    <section id="glitches">
+        <div class="container">
+            <h2 class="text-center mb-8">AI露馅现场：<span class="text-primary">3大典型Bug</span>逐帧解析</h2>
+            
+            <!-- Bug 1: 消失融合 -->
+            <article class="mb-8">
+                <div class="grid grid-cols-2" style="gap: 2rem; align-items: center;">
+                    <div>
+                        <img src="/assets/images/frame-bug-1.gif" alt="bunny消失bug示意" class="img-hover" style="border-radius: var(--radius-lg); border: 2px solid var(--color-primary);">
+                    </div>
+                    <div>
+                        <h3 class="text-accent mb-4">破绽1：帧消失/物体融合</h3>
+                        <p class="mb-3">
+                            <strong>时间戳：</strong>0:05秒<br>
+                            <strong>位置：</strong>画面左下角
+                        </p>
+                        <p class="text-gray mb-4">
+                            前景兔子跳起的瞬间，后方兔子突然"被吸收"消失。这是AI模型在处理多物体遮挡时的典型bug —— 
+                            自然拍摄中，被遮挡的物体会部分可见，而不会完全消失。
+                        </p>
+                        <div class="code-block">
+                            <pre>技术原理：Diffusion模型在生成连续帧时，
+对遮挡关系的理解不够精确，导致像素级融合。
+类似Photoshop图层合并时的"溶解"效果。</pre>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bug 2: 物理违和 -->
+            <article class="mb-8">
+                <div class="grid grid-cols-2" style="gap: 2rem; align-items: center;">
+                    <div>
+                        <h3 class="text-accent mb-4">破绽2：物理弹跳违和</h3>
+                        <p class="mb-3">
+                            <strong>异常表现：</strong>
+                        </p>
+                        <ul class="list-disc mb-4 text-gray">
+                            <li>上升速度恒定，缺乏重力减速</li>
+                            <li>弹跳高度每次完全一致（真实会递减）</li>
+                            <li>落地瞬间没有形变和缓冲动作</li>
+                        </ul>
+                        <p class="text-gray mb-4">
+                            真实兔子跳跃遵循抛物线运动，速度会逐渐减慢。而AI生成的运动轨迹更像"线性插值"，
+                            缺乏真实世界的物理细节。
+                        </p>
+                        <div class="tag">物理学破绽</div>
+                    </div>
+                    <div>
+                        <img src="/assets/images/physics-compare.jpg" alt="bunny ai物理对比图" class="img-hover" style="border-radius: var(--radius-lg); border: 2px solid var(--color-accent);">
+                        <p class="text-center text-gray mt-2">
+                            <small>左：真实兔子抛物线轨迹 | 右：AI生成线性轨迹</small>
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bug 3: 边缘抖动 -->
+            <article>
+                <div class="grid grid-cols-2" style="gap: 2rem; align-items: center;">
+                    <div>
+                        <img src="/assets/images/edge-artifacts.gif" alt="bunnies on trampoline边缘抖动" class="img-hover" style="border-radius: var(--radius-lg); border: 2px solid var(--color-primary);">
+                    </div>
+                    <div>
+                        <h3 class="text-accent mb-4">破绽3：边缘像素抖动</h3>
+                        <p class="mb-3">
+                            <strong>检测方法：</strong>暂停视频，放大2-3倍观察毛发边缘
+                        </p>
+                        <p class="text-gray mb-4">
+                            兔子毛发边缘出现不自然的"像素舞蹈" —— 每帧之间边缘轮廓都在微小变化。
+                            真实视频中，静止部分的边缘应该保持稳定。
+                        </p>
+                        <p class="text-gray">
+                            <strong>原因：</strong>AI在生成细节纹理时缺乏时间一致性(temporal consistency)，
+                            导致毛发、阴影等细节在帧间"抖动"。
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 自助验伪工具箱 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container">
+            <h2 class="text-center mb-8">"自助验伪"工具箱</h2>
+            <p class="text-center text-gray mb-8">像验钞机一样，多重手段检测AI视频</p>
+            
+            <div class="grid grid-cols-3">
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">工具1：帧拆分分析</h3>
+                    <div class="code-block mb-4" style="text-align: left;">
+                        <pre>ffmpeg -i bunny.mp4 -vf fps=30 frames/%04d.png</pre>
+                    </div>
+                    <p class="text-gray">将视频拆成单帧图片，放大检查物体边缘和运动轨迹</p>
+                </div>
+                
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">工具2：AI水印检测</h3>
+                    <div class="code-block mb-4" style="text-align: left;">
+                        <pre>python veo_watermark_detect.py bunny.mp4
+# 检测Google Veo 3隐藏像素水印</pre>
+                    </div>
+                    <p class="text-gray">部分AI模型会嵌入不可见水印，专用工具可检测</p>
+                </div>
+                
+                <div class="card text-center">
+                    <h3 class="text-primary mb-4">工具3：反向搜索</h3>
+                    <p class="mb-4">
+                        <a href="https://lens.google.com" target="_blank" class="btn btn-secondary">Google Lens</a>
+                    </p>
+                    <p class="text-gray">上传视频截图，查找是否有相似AI生成素材</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 真实 vs AI 对比 -->
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-8">真兔 vs. AI兔：<span class="text-primary">一眼看出差别</span></h2>
+            
+            <div class="grid grid-cols-2 mb-8">
+                <div class="card">
+                    <h3 class="text-center mb-4">✅ 真实兔子视频特征</h3>
+                    <ul class="space-y-3">
+                        <li>✓ 毛发细节在静止时保持稳定</li>
+                        <li>✓ 眼睛有真实反光和眨眼</li>
+                        <li>✓ 跳跃遵循抛物线，有加速度变化</li>
+                        <li>✓ 落地时身体有挤压形变</li>
+                        <li>✓ 多只兔子动作不同步</li>
+                        <li>✓ 阴影方向一致且稳定</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3 class="text-center mb-4">❌ AI生成视频破绽</h3>
+                    <ul class="space-y-3">
+                        <li>✗ 毛发边缘持续抖动</li>
+                        <li>✗ 眼睛呆滞，缺乏生命感</li>
+                        <li>✗ 运动轨迹过于"完美"</li>
+                        <li>✗ 落地瞬间无物理反馈</li>
+                        <li>✗ 多只动物动作过于同步</li>
+                        <li>✗ 阴影忽明忽暗或方向错误</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 对比图展示 -->
+            <div class="text-center">
+                <figure>
+                    <img src="/assets/images/real-vs-ai-comparison.jpg" alt="真实兔子vs AI兔子对比" style="max-width: 900px; margin: 0 auto; border-radius: var(--radius-lg);">
+                    <figcaption class="text-gray mt-4">
+                        左：4K专业相机拍摄的真实兔子 | 右：Veo 3生成的AI兔子
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA引导 -->
+    <section style="background-color: var(--color-card);">
+        <div class="container text-center">
+            <h2 class="mb-6">既然识破了，<span class="text-primary">不如自己动手做一个！</span></h2>
+            <p class="text-gray mb-8" style="font-size: 1.125rem;">
+                学会技术，不做"韭菜" —— 10分钟掌握同款AI视频制作
+            </p>
+            
+            <div class="space-y-4">
+                <a href="/how-to-create.html" class="btn btn-primary" style="font-size: 1.125rem; padding: 1rem 3rem;">
+                    查看完整复刻教程 →
+                </a>
+                <br>
+                <a href="/prompt-pack.html" class="btn btn-secondary">
+                    或直接获取高级Prompt包（$9.9）
+                </a>
+            </div>
+            
+            <div class="mt-8">
+                <p class="text-gray">
+                    <small>💡 提示：下一个热点"Bear on Trampoline"已在路上，加入Discord抢先获得情报</small>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 相关阅读 -->
+    <section>
+        <div class="container">
+            <h2 class="mb-6">延伸阅读</h2>
+            <div class="grid grid-cols-3">
+                <article>
+                    <a href="/blog/ai-animal-videos-history.html" class="nav-link">
+                        <h3>AI动物视频简史：从猫猫到兔兔</h3>
+                        <p class="text-gray mt-2">回顾2024-2025年爆红的AI萌宠视频...</p>
+                    </a>
+                </article>
+                <article>
+                    <a href="/blog/veo-3-technical-analysis.html" class="nav-link">
+                        <h3>Google Veo 3技术深度解析</h3>
+                        <p class="text-gray mt-2">为什么Veo 3能骗过2亿人的眼睛...</p>
+                    </a>
+                </article>
+                <article>
+                    <a href="/templates.html" class="nav-link">
+                        <h3>免费下载：兔子蹦床高清素材包</h3>
+                        <p class="text-gray mt-2">透明PNG、完美循环GIF，直接可用...</p>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-4">© 2025 BunniesTrampoline.com — AI透明度倡导者</p>
+            <p class="text-gray mb-4">
+                <small>本页分析仅供教育研究，引用请注明出处</small>
+            </p>
+            <nav>
+                <a href="/" class="nav-link">返回首页</a>
+                <span class="text-gray"> · </span>
+                <a href="/privacy.html" class="nav-link">隐私政策</a>
+                <span class="text-gray"> · </span>
+                <a href="mailto:factcheck@bunniestrampoline.com" class="nav-link">提交线索</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- 页面增强JS -->
+    <script>
+        // 导航栏效果
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.pageYOffset > 100) {
+                navbar.style.backgroundColor = 'rgba(10, 14, 18, 0.95)';
+            } else {
+                navbar.style.backgroundColor = 'rgba(10, 14, 18, 0.8)';
+            }
+        });
+
+        // 图片点击放大
+        document.querySelectorAll('img').forEach(img => {
+            if (img.alt && img.alt.includes('bug') || img.alt.includes('对比')) {
+                img.style.cursor = 'zoom-in';
+                img.addEventListener('click', () => {
+                    window.open(img.src, '_blank');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

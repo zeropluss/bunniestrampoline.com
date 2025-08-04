@@ -1,19 +1,30 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 - 兔子跳走了 | Bunny Trampoline</title>
-    <meta name="description" content="页面未找到，但别担心，我们有更多精彩内容等着你。">
+    <title>404 - Bunny Bounced Away | Bunny Trampoline</title>
+    <meta name="description" content="Page not found, but don't worry — we have more exciting content waiting for you.">
     <meta name="robots" content="noindex, follow">
     
-    <!-- 字体 -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- 样式 -->
+    <!-- Styles -->
     <link rel="stylesheet" href="/assets/css/style.css">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#20F3B0">
+    <meta name="msapplication-TileColor" content="#0A0E12">
+    <meta name="theme-color" content="#0A0E12">
     
     <style>
         .bunny-404 {
@@ -37,50 +48,50 @@
                     <span style="font-family: var(--font-bebas); font-size: 1.5rem; color: var(--color-primary);">BUNNY TRAMPOLINE</span>
                 </a>
                 <ul class="nav-menu hide-mobile">
-                    <li><a href="/" class="nav-link">首页</a></li>
-                    <li><a href="/ai-vs-real.html" class="nav-link">真假鉴定</a></li>
-                    <li><a href="/how-to-create.html" class="nav-link">复刻教程</a></li>
-                    <li><a href="/templates.html" class="nav-link">素材库</a></li>
-                    <li><a href="/prompt-pack.html" class="nav-link text-accent">Prompt包</a></li>
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li><a href="/ai-vs-real.html" class="nav-link">Real vs Fake</a></li>
+                    <li><a href="/how-to-create.html" class="nav-link">Tutorial</a></li>
+                    <li><a href="/templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="/prompt-pack.html" class="nav-link text-accent">Prompt Pack</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- 404内容 -->
+    <!-- 404 Content -->
     <div class="hero">
         <div class="container text-center">
             <div class="bunny-404 text-primary mb-4">🐰</div>
-            <h1 class="mb-4">404 - 兔子跳走了！</h1>
+            <h1 class="mb-4">404 - Bunny Bounced Away!</h1>
             <p class="text-gray mb-8" style="font-size: 1.25rem;">
-                这只兔子跳得太高，找不到回来的路了...<br>
-                不过别担心，我们还有很多兔子在等你
+                This bunny jumped too high and couldn't find its way back...<br>
+                But don't worry, we have plenty more bunnies waiting for you
             </p>
             
             <div class="space-y-4">
-                <a href="/" class="btn btn-primary">回到首页</a>
-                <a href="/how-to-create.html" class="btn btn-secondary ml-4">学习制作兔子视频</a>
+                <a href="/" class="btn btn-primary">Back to Home</a>
+                <a href="/how-to-create.html" class="btn btn-secondary ml-4">Learn to Create Bunny Videos</a>
             </div>
             
             <div class="mt-8">
-                <p class="text-gray">或者看看这些热门页面：</p>
+                <p class="text-gray">Or check out these popular pages:</p>
                 <div class="mt-4">
-                    <a href="/ai-vs-real.html" class="text-primary">真假鉴定</a>
+                    <a href="/ai-vs-real.html" class="text-primary">Real vs Fake</a>
                     <span class="text-gray mx-2">·</span>
-                    <a href="/templates.html" class="text-primary">免费素材</a>
+                    <a href="/templates.html" class="text-primary">Free Templates</a>
                     <span class="text-gray mx-2">·</span>
-                    <a href="/prompt-pack.html" class="text-primary">Prompt包</a>
+                    <a href="/prompt-pack.html" class="text-primary">Prompt Pack</a>
                 </div>
             </div>
         </div>
     </div>
 
     <script>
-        // 5秒后自动建议跳转
+        // Auto-redirect suggestion after 8 seconds
         setTimeout(() => {
             const suggestion = document.createElement('div');
             suggestion.className = 'text-center mt-8 fade-in';
-            suggestion.innerHTML = '<p class="text-accent">💡 提示：5秒后将自动跳转到首页...</p>';
+            suggestion.innerHTML = '<p class="text-accent">💡 Tip: Auto-redirecting to homepage in 5 seconds...</p>';
             document.querySelector('.hero .container').appendChild(suggestion);
             
             setTimeout(() => {

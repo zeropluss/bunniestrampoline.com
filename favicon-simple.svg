@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none">
+  <!-- Background -->
+  <rect width="16" height="16" rx="2" fill="#0A0E12"/>
+  
+  <!-- Simple bunny -->
+  <g fill="#20F3B0">
+    <!-- Head -->
+    <circle cx="8" cy="9" r="3"/>
+    <!-- Ears -->
+    <rect x="5.5" y="4" width="2" height="4" rx="1"/>
+    <rect x="8.5" y="4" width="2" height="4" rx="1"/>
+    <!-- Trampoline -->
+    <rect x="2" y="13" width="12" height="1" rx="0.5"/>
+  </g>
+</svg>

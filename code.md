@@ -12,3 +12,11 @@
 
   gtag('config', 'G-2BERFP31RF');
 </script>
+
+
+
+  - / (首页)
+  - /ai-vs-real.html
+  - /how-to-create.html
+  - /templates.html
+  - /prompt-pack.html

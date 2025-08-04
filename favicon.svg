@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Background -->
+  <rect width="512" height="512" rx="64" fill="#0A0E12"/>
+  
+  <!-- Neon glow effect -->
+  <circle cx="256" cy="280" r="140" fill="#20F3B0" opacity="0.2" filter="blur(40px)"/>
+  
+  <!-- Bunny silhouette -->
+  <g transform="translate(256, 256)">
+    <!-- Body -->
+    <ellipse cx="0" cy="40" rx="80" ry="100" fill="#20F3B0"/>
+    
+    <!-- Head -->
+    <circle cx="0" cy="-40" r="60" fill="#20F3B0"/>
+    
+    <!-- Ears -->
+    <ellipse cx="-30" cy="-100" rx="20" ry="60" fill="#20F3B0" transform="rotate(-15 -30 -100)"/>
+    <ellipse cx="30" cy="-100" rx="20" ry="60" fill="#20F3B0" transform="rotate(15 30 -100)"/>
+    
+    <!-- Inner ears -->
+    <ellipse cx="-30" cy="-100" rx="10" ry="40" fill="#FF2EC6" transform="rotate(-15 -30 -100)"/>
+    <ellipse cx="30" cy="-100" rx="10" ry="40" fill="#FF2EC6" transform="rotate(15 30 -100)"/>
+    
+    <!-- Eyes -->
+    <circle cx="-20" cy="-40" r="8" fill="#0A0E12"/>
+    <circle cx="20" cy="-40" r="8" fill="#0A0E12"/>
+    
+    <!-- Nose -->
+    <path d="M -8,-20 Q 0,-15 8,-20 Q 0,-25 -8,-20" fill="#FF2EC6"/>
+    
+    <!-- Trampoline line -->
+    <rect x="-120" y="140" width="240" height="8" rx="4" fill="#20F3B0"/>
+    <rect x="-100" y="148" width="20" height="40" rx="2" fill="#20F3B0"/>
+    <rect x="80" y="148" width="20" height="40" rx="2" fill="#20F3B0"/>
+  </g>
+</svg>

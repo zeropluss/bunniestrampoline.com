@@ -7,7 +7,6 @@
 - `favicon-simple.svg` - Simplified SVG for small sizes
 - `safari-pinned-tab.svg` - Safari pinned tabs (monochrome)
 - `site.webmanifest` - Web app manifest
-- `generate-favicons.html` - Interactive favicon generator
 
 ### 🔧 Still Need to Create:
 - `favicon.ico` - 32x32 ICO format (legacy browsers)
@@ -32,13 +31,7 @@
 
 ## 🛠️ Creation Methods
 
-### Option 1: Use Our Generator
-1. Open `generate-favicons.html` in browser
-2. Click "Generate Canvas Previews"
-3. Download each size as PNG
-4. Convert 32x32 PNG to ICO format
-
-### Option 2: Use Online Tools
+### Option 1: Use Online Tools
 1. **RealFaviconGenerator** (Recommended)
    - URL: https://realfavicongenerator.net/
    - Upload a 512x512 PNG
@@ -48,7 +41,7 @@
    - URL: https://favicon.io/
    - Create from text, image, or emoji
 
-### Option 3: Manual Creation
+### Option 2: Manual Creation
 Use design software like:
 - **Figma** (Free)
 - **Adobe Illustrator** 
@@ -108,7 +101,7 @@ Use design software like:
 ---
 
 **Next Steps:**
-1. Use the generator or online tools to create missing PNG/ICO files
+1. Use online tools to create missing PNG/ICO files
 2. Upload all files to website root
 3. Test on different browsers and devices
 4. Monitor in Google Search Console

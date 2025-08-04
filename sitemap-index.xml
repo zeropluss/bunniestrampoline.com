@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 主站地图 -->
+  <sitemap>
+    <loc>https://bunniestrampoline.com/sitemap.xml</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+  </sitemap>
+  
+  <!-- 未来博客文章站点地图 -->
+  <sitemap>
+    <loc>https://bunniestrampoline.com/sitemap-blog.xml</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+  </sitemap>
+  
+  <!-- 未来图片站点地图 -->
+  <sitemap>
+    <loc>https://bunniestrampoline.com/sitemap-images.xml</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+  </sitemap>
+  
+  <!-- 未来视频站点地图 -->
+  <sitemap>
+    <loc>https://bunniestrampoline.com/sitemap-videos.xml</loc>
+    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+  </sitemap>
+</sitemapindex>

@@ -406,3 +406,241 @@ img {
     display: none;
   }
 }
+
+/* 额外的优化样式 */
+
+/* 链接默认样式 */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+/* 选中文本样式 */
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+::-moz-selection {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* 焦点可见性 - 无障碍优化 */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* 性能优化 - 减少重绘 */
+.card,
+.btn,
+.img-hover,
+.nav-link {
+  will-change: transform;
+}
+
+/* 打印样式 */
+@media print {
+  .navbar,
+  .footer,
+  .btn,
+  .hide-print {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+}
+
+/* 加载动画 */
+.loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: var(--color-primary);
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* 响应式字体大小 */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* 高对比度模式支持 */
+@media (prefers-contrast: high) {
+  :root {
+    --color-primary: #00FF88;
+    --color-accent: #FF0099;
+  }
+}
+
+/* 暗色模式优化（虽然已经是暗色主题） */
+@media (prefers-color-scheme: light) {
+  /* 为喜欢亮色的用户提供选择 */
+  body.light-mode {
+    --color-bg: #FFFFFF;
+    --color-card: #F3F4F6;
+    --color-white: #111827;
+    --color-gray: #6B7280;
+  }
+}
+
+/* 减少动画 - 无障碍 */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 修复移动端导航栏 */
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-wrap: wrap;
+  }
+  
+  .nav-menu {
+    width: 100%;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* 按钮组样式 */
+.btn-group {
+  display: inline-flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* 徽章样式 */
+.badge {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+/* 提示框样式 */
+.alert {
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 1rem;
+  border: 1px solid;
+}
+
+.alert-success {
+  background-color: rgba(32, 243, 176, 0.1);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.alert-error {
+  background-color: rgba(255, 46, 198, 0.1);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Flexbox工具类 */
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+/* 文本工具类 */
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+/* 光标样式 */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* 防止文本选中 */
+.select-none {
+  user-select: none;
+}
+
+/* 截断文本 */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 渐变背景 */
+.gradient-bg {
+  background: linear-gradient(135deg, var(--color-card) 0%, rgba(32, 243, 176, 0.1) 100%);
+}
+
+/* 模糊背景 */
+.blur-bg {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}

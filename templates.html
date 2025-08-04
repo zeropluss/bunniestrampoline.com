@@ -27,12 +27,12 @@
     <meta name="msapplication-TileColor" content="#0A0E12">
     <meta name="theme-color" content="#0A0E12">
     
-    <!-- 字体 -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- 样式 -->
+    <!-- Styles -->
     <link rel="stylesheet" href="/assets/css/style.css">
     
     <!-- Analytics -->
@@ -62,7 +62,7 @@
     </script>
     
     <style>
-        /* 瀑布流布局 */
+        /* Masonry layout */
         .masonry-grid {
             column-count: 4;
             column-gap: 1.5rem;
@@ -91,7 +91,7 @@
             margin-bottom: 1.5rem;
         }
         
-        /* 素材卡片悬停效果 */
+        /* Asset card hover effects */
         .template-card {
             position: relative;
             overflow: hidden;
@@ -120,7 +120,7 @@
             transform: translateY(0);
         }
         
-        /* 筛选标签 */
+        /* Filter tags */
         .filter-tag {
             display: inline-block;
             padding: 0.5rem 1rem;
@@ -144,7 +144,7 @@
     </style>
 </head>
 <body>
-    <!-- 导航栏 -->
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
             <div class="navbar-content">
@@ -162,7 +162,7 @@
         </div>
     </nav>
 
-    <!-- Hero区域 -->
+    <!-- Hero Section -->
     <header style="padding-top: 6rem; padding-bottom: 3rem;">
         <div class="container text-center">
             <h1 class="mb-4">Free <span class="text-primary">Bunny Trampoline</span> Template Library</h1>
@@ -185,14 +185,14 @@
                     <p class="text-gray">Free License</p>
                 </div>
                 <div class="text-center">
-                    <h3 class="text-primary">0水印</h3>
+                    <h3 class="text-primary">No Watermark</h3>
                     <p class="text-gray">Clean Assets</p>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- 快速下载区 -->
+    <!-- Quick Download Section -->
     <section style="background-color: var(--color-card);">
         <div class="container">
             <div class="card" style="border: 2px solid var(--color-primary); max-width: 800px; margin: 0 auto; text-align: center;">
@@ -240,121 +240,121 @@
         </div>
     </section>
 
-    <!-- 分类筛选 -->
+    <!-- Category Filter -->
     <section>
         <div class="container">
-            <h2 class="text-center mb-6">按分类浏览</h2>
+            <h2 class="text-center mb-6">Browse by Category</h2>
             
             <div class="text-center mb-8" id="filterTags">
-                <span class="filter-tag active" data-filter="all">全部</span>
-                <span class="filter-tag" data-filter="png">透明PNG</span>
-                <span class="filter-tag" data-filter="gif">循环GIF</span>
-                <span class="filter-tag" data-filter="meme">Meme模板</span>
-                <span class="filter-tag" data-filter="video">视频片段</span>
-                <span class="filter-tag" data-filter="sticker">贴纸素材</span>
-                <span class="filter-tag" data-filter="wallpaper">壁纸</span>
+                <span class="filter-tag active" data-filter="all">All</span>
+                <span class="filter-tag" data-filter="png">Transparent PNGs</span>
+                <span class="filter-tag" data-filter="gif">Loop GIFs</span>
+                <span class="filter-tag" data-filter="meme">Meme Templates</span>
+                <span class="filter-tag" data-filter="video">Video Clips</span>
+                <span class="filter-tag" data-filter="sticker">Sticker Assets</span>
+                <span class="filter-tag" data-filter="wallpaper">Wallpapers</span>
             </div>
             
-            <!-- 瀑布流展示 -->
+            <!-- Waterfall Display -->
             <div class="masonry-grid" id="templateGallery">
-                <!-- PNG素材 -->
+                <!-- PNG Assets -->
                 <div class="masonry-item" data-category="png">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-jump-01.png" alt="bunny trampoline png透明底" style="width: 100%;">
+                        <img src="/assets/templates/bunny-jump-01.png" alt="bunny trampoline png transparent background" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">跳跃瞬间#01</h4>
+                            <h4 class="text-white mb-2">Jump Moment #01</h4>
                             <div>
                                 <span class="tag">PNG</span>
                                 <span class="tag">2048x2048</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-jump-01.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-jump-01.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
-                <!-- GIF素材 -->
+                <!-- GIF Assets -->
                 <div class="masonry-item" data-category="gif">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-loop-01.gif" alt="bunnies on trampoline gif循环" style="width: 100%;">
+                        <img src="/assets/templates/bunny-loop-01.gif" alt="bunnies on trampoline gif loop" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">完美循环#01</h4>
+                            <h4 class="text-white mb-2">Perfect Loop #01</h4>
                             <div>
                                 <span class="tag">GIF</span>
                                 <span class="tag">1080x1080</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-loop-01.gif')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-loop-01.gif')">Download</button>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Meme模板 -->
+                <!-- Meme Templates -->
                 <div class="masonry-item" data-category="meme">
                     <div class="template-card card">
                         <img src="/assets/templates/bunny-meme-01.png" alt="bunny trampoline meme template" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">空白对话框模板</h4>
+                            <h4 class="text-white mb-2">Blank Dialog Template</h4>
                             <div>
                                 <span class="tag">MEME</span>
                                 <span class="tag">1200x1200</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-meme-01.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-meme-01.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
-                <!-- 更多素材... 这里展示12个示例 -->
+                <!-- More assets... showing 12 examples here -->
                 <div class="masonry-item" data-category="png">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-jump-02.png" alt="bunny ai透明素材" style="width: 100%;">
+                        <img src="/assets/templates/bunny-jump-02.png" alt="bunny ai transparent asset" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">空中悬停#02</h4>
+                            <h4 class="text-white mb-2">Airborne Hover #02</h4>
                             <div>
                                 <span class="tag">PNG</span>
                                 <span class="tag">2048x2048</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-jump-02.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-jump-02.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="gif">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-bounce.gif" alt="bunny trampoline动图" style="width: 100%;">
+                        <img src="/assets/templates/bunny-bounce.gif" alt="bunny trampoline animated gif" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">弹跳特写</h4>
+                            <h4 class="text-white mb-2">Bounce Close-up</h4>
                             <div>
                                 <span class="tag">GIF</span>
                                 <span class="tag">800x800</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-bounce.gif')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-bounce.gif')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="sticker">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-sticker-01.png" alt="bunny贴纸素材" style="width: 100%;">
+                        <img src="/assets/templates/bunny-sticker-01.png" alt="bunny sticker asset" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">WhatsApp贴纸#01</h4>
+                            <h4 class="text-white mb-2">WhatsApp Sticker #01</h4>
                             <div>
                                 <span class="tag">STICKER</span>
                                 <span class="tag">512x512</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-sticker-01.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-sticker-01.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="wallpaper">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-wallpaper-4k.jpg" alt="bunny trampoline壁纸" style="width: 100%;">
+                        <img src="/assets/templates/bunny-wallpaper-4k.jpg" alt="bunny trampoline wallpaper" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">4K桌面壁纸</h4>
+                            <h4 class="text-white mb-2">4K Desktop Wallpaper</h4>
                             <div>
                                 <span class="tag">WALLPAPER</span>
                                 <span class="tag">3840x2160</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-wallpaper-4k.jpg')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-wallpaper-4k.jpg')">Download</button>
                         </div>
                     </div>
                 </div>
@@ -365,137 +365,137 @@
                             <source src="/assets/templates/bunny-clip-01.mp4" type="video/mp4">
                         </video>
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">绿幕视频片段</h4>
+                            <h4 class="text-white mb-2">Green Screen Video Clip</h4>
                             <div>
                                 <span class="tag">MP4</span>
                                 <span class="tag">1920x1080</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-clip-01.mp4')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-clip-01.mp4')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="meme">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-meme-drake.png" alt="bunny drake meme模板" style="width: 100%;">
+                        <img src="/assets/templates/bunny-meme-drake.png" alt="bunny drake meme template" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">Drake格式模板</h4>
+                            <h4 class="text-white mb-2">Drake Format Template</h4>
                             <div>
                                 <span class="tag">MEME</span>
                                 <span class="tag">1000x1000</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-meme-drake.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-meme-drake.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="png">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-group.png" alt="bunnies群体透明png" style="width: 100%;">
+                        <img src="/assets/templates/bunny-group.png" alt="bunnies group transparent png" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">五只兔子组合</h4>
+                            <h4 class="text-white mb-2">Five Bunny Group</h4>
                             <div>
                                 <span class="tag">PNG</span>
                                 <span class="tag">3000x2000</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-group.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-group.png')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="gif">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-spin.gif" alt="bunny旋转gif" style="width: 100%;">
+                        <img src="/assets/templates/bunny-spin.gif" alt="bunny spinning gif" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">360度旋转</h4>
+                            <h4 class="text-white mb-2">360° Rotation</h4>
                             <div>
                                 <span class="tag">GIF</span>
                                 <span class="tag">600x600</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-spin.gif')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-spin.gif')">Download</button>
                         </div>
                     </div>
                 </div>
                 
                 <div class="masonry-item" data-category="sticker">
                     <div class="template-card card">
-                        <img src="/assets/templates/bunny-emoji-pack.png" alt="bunny表情包" style="width: 100%;">
+                        <img src="/assets/templates/bunny-emoji-pack.png" alt="bunny emoji pack" style="width: 100%;">
                         <div class="template-overlay">
-                            <h4 class="text-white mb-2">表情包合集</h4>
+                            <h4 class="text-white mb-2">Emoji Pack Collection</h4>
                             <div>
                                 <span class="tag">EMOJI</span>
                                 <span class="tag">2048x512</span>
                             </div>
-                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-emoji-pack.png')">下载</button>
+                            <button class="btn btn-primary btn-sm mt-2" onclick="downloadFile('bunny-emoji-pack.png')">Download</button>
                         </div>
                     </div>
                 </div>
             </div>
             
-            <!-- 加载更多 -->
+            <!-- Load More -->
             <div class="text-center mt-8">
                 <button class="btn btn-secondary" id="loadMore">
-                    加载更多素材
+                    Load More Assets
                 </button>
                 <p class="text-gray mt-4">
-                    已显示 <span id="showCount">12</span> / <span id="totalCount">2000+</span> 个素材
+                    Showing <span id="showCount">12</span> / <span id="totalCount">2000+</span> assets
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- 使用说明 -->
+    <!-- Usage Guide -->
     <section style="background-color: var(--color-card);">
         <div class="container">
-            <h2 class="text-center mb-8">素材使用指南</h2>
+            <h2 class="text-center mb-8">Asset Usage Guide</h2>
             
             <div class="grid grid-cols-3">
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">🎨 设计软件使用</h3>
+                    <h3 class="text-primary mb-4">🎨 Design Software Usage</h3>
                     <p class="text-gray mb-4">
-                        PNG格式可直接拖入Photoshop、Canva等设计软件，
-                        背景已经透明处理，无需再抠图。
+                        PNG formats can be directly dragged into Photoshop, Canva, and other design software.
+                        Backgrounds are already transparent - no need for additional masking.
                     </p>
                     <details>
-                        <summary class="cursor-pointer text-primary">查看教程</summary>
+                        <summary class="cursor-pointer text-primary">View Tutorial</summary>
                         <div class="text-left text-gray mt-3">
                             <ol class="list-decimal ml-6">
-                                <li>下载PNG文件</li>
-                                <li>拖入PS图层</li>
-                                <li>调整大小位置</li>
-                                <li>添加你的创意</li>
+                                <li>Download PNG file</li>
+                                <li>Drag into PS layer</li>
+                                <li>Adjust size and position</li>
+                                <li>Add your creativity</li>
                             </ol>
                         </div>
                     </details>
                 </div>
                 
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">📹 视频剪辑使用</h3>
+                    <h3 class="text-primary mb-4">📹 Video Editing Usage</h3>
                     <p class="text-gray mb-4">
-                        GIF和MP4素材可导入Premiere、Final Cut等软件，
-                        支持色键抠像和混合模式。
+                        GIF and MP4 assets can be imported into Premiere, Final Cut, and other software.
+                        Supports chroma key and blend modes.
                     </p>
                     <details>
-                        <summary class="cursor-pointer text-primary">查看教程</summary>
+                        <summary class="cursor-pointer text-primary">View Tutorial</summary>
                         <div class="text-left text-gray mt-3">
                             <ol class="list-decimal ml-6">
-                                <li>导入视频轨道</li>
-                                <li>设置混合模式为"滤色"</li>
-                                <li>调整不透明度</li>
-                                <li>添加动画效果</li>
+                                <li>Import to video track</li>
+                                <li>Set blend mode to "Screen"</li>
+                                <li>Adjust opacity</li>
+                                <li>Add animation effects</li>
                             </ol>
                         </div>
                     </details>
                 </div>
                 
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">💬 社交媒体使用</h3>
+                    <h3 class="text-primary mb-4">💬 Social Media Usage</h3>
                     <p class="text-gray mb-4">
-                        Meme模板和贴纸专为社交媒体优化，
-                        尺寸符合各平台最佳规格。
+                        Meme templates and stickers optimized for social media.
+                        Dimensions match optimal specs for each platform.
                     </p>
                     <details>
-                        <summary class="cursor-pointer text-primary">查看教程</summary>
+                        <summary class="cursor-pointer text-primary">View Tutorial</summary>
                         <div class="text-left text-gray mt-3">
                             <ul class="list-disc ml-6">
                                 <li>Instagram: 1080x1080</li>
@@ -510,107 +510,107 @@
         </div>
     </section>
 
-    <!-- 授权说明 -->
+    <!-- License Information -->
     <section>
         <div class="container">
             <div class="card" style="max-width: 800px; margin: 0 auto;">
-                <h2 class="text-center mb-6">📜 授权说明</h2>
+                <h2 class="text-center mb-6">📜 License Information</h2>
                 
                 <div class="text-center mb-6">
-                    <img src="/assets/images/cc0-badge.png" alt="CC0授权标志" style="height: 60px; display: inline-block;">
+                    <img src="/assets/images/cc0-badge.png" alt="CC0 license badge" style="height: 60px; display: inline-block;">
                 </div>
                 
                 <div class="grid grid-cols-2" style="gap: 2rem;">
                     <div>
-                        <h3 class="text-primary mb-3">✅ 你可以：</h3>
+                        <h3 class="text-primary mb-3">✅ You can:</h3>
                         <ul class="space-y-2 text-gray">
-                            <li>✓ 免费用于任何用途（包括商业）</li>
-                            <li>✓ 无需署名或标注来源</li>
-                            <li>✓ 修改、混合、二次创作</li>
-                            <li>✓ 分发给其他人使用</li>
-                            <li>✓ 用于印刷品、网站、APP</li>
+                            <li>✓ Use freely for any purpose (including commercial)</li>
+                            <li>✓ No attribution or source citation required</li>
+                            <li>✓ Modify, remix, and create derivatives</li>
+                            <li>✓ Distribute to others for use</li>
+                            <li>✓ Use in print, websites, and apps</li>
                         </ul>
                     </div>
                     
                     <div>
-                        <h3 class="text-accent mb-3">❌ 请不要：</h3>
+                        <h3 class="text-accent mb-3">❌ Please don't:</h3>
                         <ul class="space-y-2 text-gray">
-                            <li>✗ 声称是你原创的作品</li>
-                            <li>✗ 用于误导性内容</li>
-                            <li>✗ 批量倒卖原始文件</li>
-                            <li>✗ 用于违法用途</li>
+                            <li>✗ Claim as your original work</li>
+                            <li>✗ Use for misleading content</li>
+                            <li>✗ Bulk resell original files</li>
+                            <li>✗ Use for illegal purposes</li>
                         </ul>
                     </div>
                 </div>
                 
                 <div class="text-center mt-6">
-                    <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh" target="_blank" class="text-primary">
-                        了解更多CC0协议详情 →
+                    <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" class="text-primary">
+                        Learn more about CC0 license details →
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 相关推荐 -->
+    <!-- Related Recommendations -->
     <section style="background-color: var(--color-card);">
         <div class="container">
-            <h2 class="text-center mb-8">获取更多资源</h2>
+            <h2 class="text-center mb-8">Get More Resources</h2>
             
             <div class="grid grid-cols-3">
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">🎯 高级Prompt包</h3>
+                    <h3 class="text-primary mb-4">🎯 Premium Prompt Pack</h3>
                     <p class="text-gray mb-4">
-                        20+精调Prompt方案<br>
-                        包含成功种子值和参数
+                        20+ Fine-tuned Prompt Solutions<br>
+                        Includes successful seed values and parameters
                     </p>
-                    <a href="/prompt-pack.html" class="btn btn-primary">仅需 $9.9</a>
+                    <a href="/prompt-pack.html" class="btn btn-primary">Only $9.9</a>
                 </div>
                 
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">📚 完整教程</h3>
+                    <h3 class="text-primary mb-4">📚 Complete Tutorial</h3>
                     <p class="text-gray mb-4">
-                        从零开始制作同款视频<br>
-                        包含所有技术细节
+                        Create similar videos from scratch<br>
+                        Includes all technical details
                     </p>
-                    <a href="/how-to-create.html" class="btn btn-secondary">免费学习</a>
+                    <a href="/how-to-create.html" class="btn btn-secondary">Learn Free</a>
                 </div>
                 
                 <div class="card text-center">
-                    <h3 class="text-primary mb-4">👥 加入社群</h3>
+                    <h3 class="text-primary mb-4">👥 Join Community</h3>
                     <p class="text-gray mb-4">
-                        获取最新素材更新<br>
-                        和2000+创作者交流
+                        Get latest asset updates<br>
+                        Connect with 2000+ creators
                     </p>
-                    <a href="https://discord.gg/bunnytrampoline" class="btn btn-secondary">Discord群组</a>
+                    <a href="https://discord.gg/bunnytrampoline" class="btn btn-secondary">Discord Group</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 页脚 -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="container text-center">
-            <p class="mb-4">© 2025 BunniesTrampoline.com — 免费素材，自由创作</p>
+            <p class="mb-4">© 2025 BunniesTrampoline.com — Free Assets, Creative Freedom</p>
             <p class="text-gray mb-4">
-                <small>所有素材均为AI生成或二次创作，请勿用于误导性传播</small>
+                <small>All assets are AI-generated or derivative works, please do not use for misleading content</small>
             </p>
             <nav>
-                <a href="/" class="nav-link">返回首页</a>
+                <a href="/" class="nav-link">Back to Home</a>
                 <span class="text-gray"> · </span>
-                <a href="/privacy.html" class="nav-link">隐私政策</a>
+                <a href="/privacy.html" class="nav-link">Privacy Policy</a>
                 <span class="text-gray"> · </span>
-                <a href="mailto:templates@bunniestrampoline.com" class="nav-link">提交素材</a>
+                <a href="mailto:templates@bunniestrampoline.com" class="nav-link">Submit Assets</a>
             </nav>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script>
-        // 筛选功能
+        // Filter functionality
         document.querySelectorAll('.filter-tag').forEach(tag => {
             tag.addEventListener('click', function() {
-                // 移除所有active类
+                // Remove all active classes
                 document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
                 this.classList.add('active');
                 
@@ -627,35 +627,35 @@
             });
         });
         
-        // 下载功能
+        // Download functionality
         function downloadFile(filename) {
-            // 统计下载
+            // Track download
             gtag('event', 'download', {
                 'event_category': 'template',
                 'event_label': filename
             });
             
-            // 创建下载链接
+            // Create download link
             const link = document.createElement('a');
             link.href = `/assets/templates/${filename}`;
             link.download = filename;
             link.click();
             
-            // 显示提示
-            showToast('下载开始...');
+            // Show notification
+            showToast('Download starting...');
         }
         
-        // 下载素材包
+        // Download asset packs
         function downloadPack(type) {
             if (type === 'basic') {
-                // 基础包直接下载
+                // Basic pack direct download
                 window.location.href = '/downloads/bunny-templates-basic.zip';
             } else {
-                // 专业包和完整包需要邮箱
-                const email = prompt('请输入邮箱接收下载链接：');
+                // Pro and complete packs need email
+                const email = prompt('Please enter email to receive download link:');
                 if (email && validateEmail(email)) {
-                    // 这里实际应该发送到后端
-                    showToast('下载链接已发送到您的邮箱！');
+                    // This should actually be sent to backend
+                    showToast('Download link sent to your email!');
                     gtag('event', 'download_pack', {
                         'event_category': 'template',
                         'event_label': type,
@@ -665,22 +665,22 @@
             }
         }
         
-        // 加载更多
+        // Load more
         let currentCount = 12;
         document.getElementById('loadMore').addEventListener('click', function() {
-            // 模拟加载更多素材
+            // Simulate loading more assets
             currentCount += 12;
             document.getElementById('showCount').textContent = currentCount;
             
             if (currentCount >= 48) {
-                this.textContent = '查看全部素材';
+                this.textContent = 'View All Assets';
                 this.onclick = () => {
-                    alert('完整素材库需要下载离线包查看');
+                    alert('Complete asset library requires downloading offline pack to view');
                 };
             }
         });
         
-        // 工具函数
+        // Utility functions
         function validateEmail(email) {
             return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
         }
@@ -707,7 +707,7 @@
             }, 3000);
         }
         
-        // 导航栏滚动效果
+        // Navbar scroll effect
         window.addEventListener('scroll', () => {
             const navbar = document.querySelector('.navbar');
             if (window.pageYOffset > 100) {
@@ -717,7 +717,7 @@
             }
         });
         
-        // 图片懒加载
+        // Image lazy loading
         if ('IntersectionObserver' in window) {
             const imageObserver = new IntersectionObserver((entries, observer) => {
                 entries.forEach(entry => {

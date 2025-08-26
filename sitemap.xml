@@ -81,24 +81,143 @@
     </image:image>
   </url>
   
-  <!-- 即将发布的博客文章 -->
+  <!-- Blog Articles -->
   <url>
     <loc>https://bunniestrampoline.com/blog/bunny-trampoline-fact-check.html</loc>
-    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://bunniestrampoline.com/blog/5-signs-ai-animal-videos.html</loc>
-    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
     <loc>https://bunniestrampoline.com/blog/bear-trampoline-next.html</loc>
-    <lastmod>2025-08-04T12:00:00+00:00</lastmod>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ai-pet-video-trends-2025.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ai-video-monetization-guide.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/beginner-ai-video-mistakes.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/future-of-ai-pet-videos.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/veo-3-vs-runway-comparison.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/google-veo-3-complete-guide.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ai-animal-video-detection-methods.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/viral-pet-video-psychology.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ai-video-generation-timeline.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/social-media-algorithm-secrets.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ethical-ai-content-creation.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/content-creator-economics.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/platform-comparison-guide.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/mobile-first-content-strategy.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/community-building-strategies.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/advanced-prompt-engineering.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://bunniestrampoline.com/blog/ai-tools-comparison-2025.html</loc>
+    <lastmod>2025-01-25T12:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
